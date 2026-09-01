@@ -1,0 +1,252 @@
+{
+  "source": "Statistics Iceland (Hagstofa \u00cdslands), Populations by religious and life stance organizations, 1998-2026",
+  "source_url": "https://px.hagstofa.is/pxen/pxweb/en/Samfelag/Samfelag__menning__5_trufelog__trufelog/MAN10001.px/",
+  "organizations": {
+    "asatruarfelagid": {
+      "name": "\u00c1satr\u00faarf\u00e9lagi\u00f0",
+      "name_en": "The \u00c1satr\u00fa Fellowship (recorded by Statistics Iceland as \"Pagan Worship\")",
+      "recognized": 1973,
+      "temple_groundbreaking": "2015-03-20",
+      "series": [
+        {
+          "year": 1998,
+          "members": 280
+        },
+        {
+          "year": 1999,
+          "members": 304
+        },
+        {
+          "year": 2000,
+          "members": 353
+        },
+        {
+          "year": 2001,
+          "members": 515
+        },
+        {
+          "year": 2002,
+          "members": 570
+        },
+        {
+          "year": 2003,
+          "members": 636
+        },
+        {
+          "year": 2004,
+          "members": 787
+        },
+        {
+          "year": 2005,
+          "members": 879
+        },
+        {
+          "year": 2006,
+          "members": 960
+        },
+        {
+          "year": 2007,
+          "members": 1040
+        },
+        {
+          "year": 2008,
+          "members": 1154
+        },
+        {
+          "year": 2009,
+          "members": 1275
+        },
+        {
+          "year": 2010,
+          "members": 1402
+        },
+        {
+          "year": 2011,
+          "members": 1648
+        },
+        {
+          "year": 2012,
+          "members": 1900
+        },
+        {
+          "year": 2013,
+          "members": 2095
+        },
+        {
+          "year": 2014,
+          "members": 2318
+        },
+        {
+          "year": 2015,
+          "members": 2591
+        },
+        {
+          "year": 2016,
+          "members": 3101
+        },
+        {
+          "year": 2017,
+          "members": 3490
+        },
+        {
+          "year": 2018,
+          "members": 4028
+        },
+        {
+          "year": 2019,
+          "members": 4342
+        },
+        {
+          "year": 2020,
+          "members": 4640
+        },
+        {
+          "year": 2021,
+          "members": 5009
+        },
+        {
+          "year": 2022,
+          "members": 5414
+        },
+        {
+          "year": 2023,
+          "members": 5641
+        },
+        {
+          "year": 2024,
+          "members": 5851
+        },
+        {
+          "year": 2025,
+          "members": 6023
+        },
+        {
+          "year": 2026,
+          "members": 6158
+        }
+      ]
+    },
+    "pagan_chieftainship": {
+      "name": "\u00c1satr\u00faarf\u00e9lagi\u00f0 Rekyav\u00edkur / Pagan Chieftainship of Reykjav\u00edk",
+      "name_en": "The Pagan Chieftainship of Reykjav\u00edk",
+      "series": [
+        {
+          "year": 1998,
+          "members": 0
+        },
+        {
+          "year": 1999,
+          "members": 0
+        },
+        {
+          "year": 2000,
+          "members": 0
+        },
+        {
+          "year": 2001,
+          "members": 0
+        },
+        {
+          "year": 2002,
+          "members": 0
+        },
+        {
+          "year": 2003,
+          "members": 0
+        },
+        {
+          "year": 2004,
+          "members": 0
+        },
+        {
+          "year": 2005,
+          "members": 0
+        },
+        {
+          "year": 2006,
+          "members": 0
+        },
+        {
+          "year": 2007,
+          "members": 18
+        },
+        {
+          "year": 2008,
+          "members": 20
+        },
+        {
+          "year": 2009,
+          "members": 20
+        },
+        {
+          "year": 2010,
+          "members": 20
+        },
+        {
+          "year": 2011,
+          "members": 21
+        },
+        {
+          "year": 2012,
+          "members": 25
+        },
+        {
+          "year": 2013,
+          "members": 24
+        },
+        {
+          "year": 2014,
+          "members": 26
+        },
+        {
+          "year": 2015,
+          "members": 21
+        },
+        {
+          "year": 2016,
+          "members": 22
+        },
+        {
+          "year": 2017,
+          "members": 25
+        },
+        {
+          "year": 2018,
+          "members": 23
+        },
+        {
+          "year": 2019,
+          "members": 26
+        },
+        {
+          "year": 2020,
+          "members": 29
+        },
+        {
+          "year": 2021,
+          "members": 31
+        },
+        {
+          "year": 2022,
+          "members": 32
+        },
+        {
+          "year": 2023,
+          "members": 35
+        },
+        {
+          "year": 2024,
+          "members": 37
+        },
+        {
+          "year": 2025,
+          "members": 39
+        },
+        {
+          "year": 2026,
+          "members": 32
+        }
+      ]
+    }
+  }
+}
